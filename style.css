@@ -1,7 +1,21 @@
-h1 {
+body {
+    background-color: lightgray;
+    font: normal 15pt Arial;
+}
+
+header {
+    color: white;
     text-align: center;
     background-color: black;
-    color: white;
+}
+
+main {
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    margin: auto;
+    width: 500px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.363);
 }
 
 div {
@@ -27,5 +41,9 @@ div#visor {
     margin-bottom: 20px;
 }
 
+footer {
+    text-align: center;
+    font-style: italic;
+}
 
 
